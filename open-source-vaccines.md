@@ -8,9 +8,11 @@ Open-source definition used: Open, transparent, collaborative and free. Free as 
 * slow & static development
 
 # Open-source vaccines could solve these issues:
-* Open-source and non-proprietary development and production could make vaccines available at cost for developing countries
-* Open-source and non-proprietary development and production could make vaccines available at cost for developing countries
-* Not-for-profit open-source development in the open, 100% transparency could invoke trust my the public.
-* Open-source model makes rapid and iterative vaccine development possible. 
+* Open-source and non-proprietary development and production could make vaccines inexpensive or cheap: available at production cost for developing countries*
+* Same argument for the poor* without access to public healthcare and or healthcare insurance
+* Not-for-profit open-source development in the open, collaborative and democratic with 100% transparency could invoke trust my the public.*
+* Open-source model makes rapid and iterative vaccine development possible*. 
+
+*like it tends to do for open-source software projects
 
 Example given: most of the current vaccines are based on peptides selected in January and February 2020. This doesn't mean these is the best selection of peptides, especially considering the virus is evaluating and new variants are becoming the most prevalent. Peptides for new variants could - and probably should - be added to the vaccines. This is much easier to do for an open-source collaborative vaccine development program. 
