@@ -1,3 +1,3 @@
 Welcome to the covid19repo wiki!
 
-[[about tests]]
+[[about tests why frequent rapid testing makes sense]]
