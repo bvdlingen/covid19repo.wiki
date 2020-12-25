@@ -12,7 +12,9 @@ Open-source definition used: Open, transparent, collaborative and free. Free as 
 * Same argument for the poor* without access to public healthcare and or healthcare insurance
 * Not-for-profit open-source development in the open, collaborative and democratic with 100% transparency could invoke trust my the public.*
 * Open-source model makes rapid and iterative vaccine development possible*. 
+_Example given: most of the current vaccines are based on peptides selected in January and February 2020. This doesn't mean these is the best selection of peptides, especially considering the virus is evaluating and new variants are becoming the most prevalent. Peptides for new variants could - and probably should - be added to the vaccines. This is much easier to do for an open-source collaborative vaccine development program. _
 
-*like it tends to do for open-source software projects
+*like it tends to do for open-source software projects. For example Linux kernel and operating system, and open-source voting machine software. EFF Public money, Public code campaign: "If it is public money, it should be public code as well". Software developed for the common good should be made available under a Free and Open Source Software licence. 
 
-Example given: most of the current vaccines are based on peptides selected in January and February 2020. This doesn't mean these is the best selection of peptides, especially considering the virus is evaluating and new variants are becoming the most prevalent. Peptides for new variants could - and probably should - be added to the vaccines. This is much easier to do for an open-source collaborative vaccine development program. 
+
+
