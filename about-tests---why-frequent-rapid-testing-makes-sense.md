@@ -1,6 +1,9 @@
-The issues with sars-ncov-2 is it being contagious before symptoms and getting ill. That's why wearing masks and frequent testing seem to be effective.
+A challenge with sars-ncov-2 from a public health point of view is the virus being contagious before symptoms and getting ill. That's why wearing masks and frequent testing seem to be effective.
  
-Lay explaination https://www.nytimes.com/interactive/2020/10/02/science/charting-a-coronavirus-infection.html
+Lay explaination
+How long before symptom onset is a person contagious?
+https://medical.mit.edu/covid-19-updates/2020/07/how-long-symptom-onset-person-contagious
+ https://www.nytimes.com/interactive/2020/10/02/science/charting-a-coronavirus-infection.html
 https://www.theatlantic.com/health/archive/2020/08/how-to-test-every-american-for-covid-19-every-day/615217/
 
 
